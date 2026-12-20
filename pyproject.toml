@@ -1,0 +1,11 @@
+[project]
+name = "e2e-messenger-backend"
+version = "0.1.0"
+description = "Backend for E2E encrypted messenger"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.115.6,<1.0.0",
+    "uvicorn[standard]>=0.34.0,<1.0.0",
+    "pydantic>=2.10.4,<3.0.0",
+]
